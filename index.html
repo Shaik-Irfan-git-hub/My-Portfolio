@@ -1,391 +1,1136 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Shaik Irfan Sharieff — AI-Focused Developer | Software Developer</title>
-  <meta name="description" content="Portfolio of Shaik Irfan Sharieff, a Computer Science Engineering student building intelligent applications and practical software solutions." />
-  <meta property="og:title" content="Shaik Irfan Sharieff — AI-Focused Developer" />
-  <meta property="og:description" content="Building Intelligent Applications & Practical Software Solutions." />
-  <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <!-- SVG icon sprite (GitHub, LinkedIn, Mail + Lucide-style icons) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.29-1.69-1.29-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></symbol>
-    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></g></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g></symbol>
-    <symbol id="i-up" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></g></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></g></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></g></symbol>
-    <symbol id="i-cpu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></g></symbol>
-    <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></g></symbol>
-    <symbol id="i-brief" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></g></symbol>
-    <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></g></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
-    <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9Z"/></symbol>
-  </svg>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Shaik Irfan Sharieff — AI-Focused Developer | Software Developer
+    </title>
+    <meta
+      name="description"
+      content="Portfolio of Shaik Irfan Sharieff, a Computer Science Engineering student building intelligent applications and practical software solutions."
+    />
+    <meta
+      property="og:title"
+      content="Shaik Irfan Sharieff — AI-Focused Developer"
+    />
+    <meta
+      property="og:description"
+      content="Building Intelligent Applications & Practical Software Solutions."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- SVG icon sprite (GitHub, LinkedIn, Mail + Lucide-style icons) -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.29-1.69-1.29-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"
+        />
+      </symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"
+        />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect x="2" y="4" width="20" height="16" rx="2" />
+          <path d="m22 7-10 6L2 7" />
+        </g>
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <path d="m7 10 5 5 5-5" />
+          <path d="M12 15V3" />
+        </g>
+      </symbol>
+      <symbol id="i-external" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M15 3h6v6" />
+          <path d="M10 14 21 3" />
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        </g>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </g>
+      </symbol>
+      <symbol id="i-up" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m18 15-6-6-6 6" />
+        </g>
+      </symbol>
+      <symbol id="i-code" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m16 18 6-6-6-6" />
+          <path d="m8 6-6 6 6 6" />
+        </g>
+      </symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <path d="M2 12h20" />
+          <path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20" />
+        </g>
+      </symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect x="4" y="4" width="16" height="16" rx="2" />
+          <rect x="9" y="9" width="6" height="6" />
+          <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+        </g>
+      </symbol>
+      <symbol id="i-award" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="12" cy="8" r="6" />
+          <path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11" />
+        </g>
+      </symbol>
+      <symbol id="i-brief" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect x="2" y="7" width="20" height="14" rx="2" />
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+        </g>
+      </symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M22 10 12 5 2 10l10 5 10-5Z" />
+          <path d="M6 12v5c3 3 9 3 12 0v-5" />
+        </g>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M20 6 9 17l-5-5"
+        />
+      </symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linejoin="round"
+          d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9Z"
+        />
+      </symbol>
+    </svg>
 
-  <!-- ============ NAVIGATION ============ -->
-  <header class="nav" id="nav">
-    <div class="container nav__inner">
-      <a href="#home" class="logo" aria-label="Irfan — home">Irfan<span>.</span></a>
-      <nav aria-label="Primary">
-        <ul class="nav__links" id="navLinks">
-          <li><a href="#home" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#certifications">Certifications</a></li>
-          <li><a href="#profiles">Profiles</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li class="nav__mobile-cta"><a href="assets/resume.pdf" download class="btn btn--primary btn--sm">Download Resume</a></li>
-        </ul>
-      </nav>
-      <a href="assets/resume.pdf" download class="btn btn--primary btn--sm nav__cta"><svg><use href="#i-download"/></svg>Resume</a>
-      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
-    </div>
-  </header>
+    <!-- ============ NAVIGATION ============ -->
+    <header class="nav" id="nav">
+      <div class="container nav__inner">
+        <a href="#home" class="logo" aria-label="Irfan — home">
+          Irfan<span>.</span>
+        </a>
 
-  <main>
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="home">
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="container hero__grid">
-        <div class="hero__text">
-          <p class="eyebrow anim" style="--d:0">Hello, I'm</p>
-          <h1 class="hero__name anim" style="--d:1">Shaik Irfan <span class="grad">Sharieff</span></h1>
-          <p class="hero__role anim" style="--d:2">AI-Focused Developer <span>|</span> Software Developer</p>
-          <p class="hero__statement anim" style="--d:3">Building Intelligent Applications &amp; Practical Software Solutions.</p>
-          <p class="hero__desc anim" style="--d:4">I'm a Computer Science Engineering student passionate about software development, artificial intelligence and building practical applications that solve real-world problems.</p>
-          <div class="hero__actions anim" style="--d:5">
-            <a href="#projects" class="btn btn--primary">Explore My Projects<svg><use href="#i-arrow"/></svg></a>
-            <a href="assets/resume.pdf" download class="btn btn--ghost"><svg><use href="#i-download"/></svg>Download Resume</a>
-          </div>
-          <div class="socials anim" style="--d:6">
-            <a href="mailto:irfan.skss786@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
-            <a href="https://github.com/Shaik-Irfan-git-hub" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
-            <a href="https://www.linkedin.com/in/irfanshaik2006/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
-          </div>
-        </div>
+        <nav aria-label="Primary">
+          <ul class="nav__links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#profiles">Profiles</a></li>
+            <li><a href="#contact">Contact</a></li>
 
-        <div class="hero__visual anim" style="--d:3">
-          <div class="profile">
-            <div class="profile__frame">
-              <img src="assets/irfan-profile.webp" alt="Portrait of Shaik Irfan Sharieff" width="420" height="520" fetchpriority="high" />
-            </div>
-            <div class="float float--code" aria-hidden="true">
-              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-              <pre><span class="k">def</span> <span class="f">build</span>(idea):
-  <span class="k">return</span> <span class="s">"solution"</span></pre>
-            </div>
-            <div class="float float--badge" aria-hidden="true"><svg><use href="#i-sparkle"/></svg><div><strong>AI-Focused</strong><small>Developer</small></div></div>
-            <div class="float float--stat" aria-hidden="true"><strong>8.8</strong><small>B.Tech CGPA</small></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section class="section" id="about">
-      <div class="container about">
-        <div class="reveal">
-          <p class="eyebrow">Get to know me</p>
-          <h2 class="title">About Me</h2>
-          <p class="lead">I'm currently pursuing a <strong>B.Tech in Computer Science and Engineering</strong> at Aditya College of Engineering &amp; Technology, after completing a Diploma in Computer Engineering.</p>
-          <p>I'm especially interested in <strong>AI-powered applications</strong> — software that uses intelligence to make everyday tasks simpler and more useful. Through my projects I've developed both frontend and backend components, from interface design to APIs and databases.</p>
-          <p>I enjoy turning ideas into practical software products, and I'm continuously improving my programming and Data Structures &amp; Algorithms skills through steady, hands-on practice.</p>
-          <ul class="interests">
-            <li>AI-Applied Engineering</li><li>Software Development</li><li>Python Development</li><li>AI-powered Applications</li>
+            <!-- Mobile Resume Preview Button -->
+            <li class="nav__mobile-cta">
+              <a
+                href="#"
+                data-document-preview="assets/resume.pdf"
+                data-title="Shaik Irfan Sharieff — Resume"
+                class="btn btn--primary btn--sm"
+                aria-label="View resume"
+              >
+                <svg><use href="#i-download" /></svg>
+                View Resume
+              </a>
+            </li>
           </ul>
-        </div>
-        <div class="stats reveal">
-          <div class="stat"><svg><use href="#i-cap"/></svg><strong>8.8</strong><span>B.Tech CGPA</span><small>CSE · Currently 3rd year</small></div>
-          <div class="stat"><svg><use href="#i-award"/></svg><strong>9.3</strong><span>Diploma CGPA</span><small>Computer Engineering</small></div>
-          <div class="stat"><svg><use href="#i-check"/></svg><strong>93%</strong><span>SSC</span><small>Netaji Sri Vidya Niketan</small></div>
-        </div>
+        </nav>
+
+        <!-- Desktop Resume Preview Button -->
+        <a
+          href="#"
+          data-document-preview="assets/resume.pdf"
+          data-title="Shaik Irfan Sharieff — Resume"
+          class="btn btn--primary btn--sm nav__cta"
+          aria-label="View resume"
+        >
+          <svg><use href="#i-download" /></svg>
+          Resume
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
-    </section>
+    </header>
 
-    <!-- ============ SKILLS ============ -->
-    <section class="section section--tint" id="skills">
-      <div class="container">
-        <div class="head reveal"><p class="eyebrow">What I work with</p><h2 class="title">Technical Skills</h2></div>
-        <div class="skills">
-          <article class="skill reveal">
-            <div class="skill__icon"><svg><use href="#i-code"/></svg></div>
-            <h3>Programming Languages</h3>
-            <ul class="tags"><li>Java</li><li>Python <em>(Basic)</em></li><li>C</li><li>C++ <em>(Basic)</em></li></ul>
-          </article>
-          <article class="skill reveal">
-            <div class="skill__icon"><svg><use href="#i-globe"/></svg></div>
-            <h3>Web Development</h3>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul>
-          </article>
-          <article class="skill reveal">
-            <div class="skill__icon"><svg><use href="#i-cpu"/></svg></div>
-            <h3>Computer Science</h3>
-            <ul class="tags"><li>Data Structures &amp; Algorithms</li><li>Database Management Systems</li><li>Object-Oriented Programming</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="home">
+        <div class="hero__bg" aria-hidden="true"></div>
 
-    <!-- ============ PROJECTS ============ -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="head reveal"><p class="eyebrow">Selected work</p><h2 class="title">Featured Projects</h2></div>
-        <div class="filters reveal" role="group" aria-label="Filter projects">
-          <button class="filter active" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter" data-filter="ai" aria-pressed="false">AI / Python</button>
-          <button class="filter" data-filter="web" aria-pressed="false">Web Development</button>
-        </div>
+        <div class="container hero__grid">
+          <!-- Hero Text -->
+          <div class="hero__text">
+            <p class="eyebrow anim" style="--d: 0">Hello, I'm</p>
 
-        <div class="projects">
-          <!-- Project 1 — featured -->
-          <article class="project project--featured reveal" data-cat="ai web">
-            <div class="project__preview preview-dash" aria-label="Illustrative UI concept of the AI-Interview-Pro dashboard (not an actual screenshot)">
-              <div class="pd__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><em>ai-interview-pro · dashboard</em></div>
-              <div class="pd__body">
-                <aside class="pd__side"><i class="on"></i><i></i><i></i><i></i></aside>
-                <div class="pd__main">
-                  <div class="pd__row">
-                    <div class="pd__card"><small>Overall score</small><b>78</b><span class="pd__ring" style="--p:78"></span></div>
-                    <div class="pd__card"><small>Sessions</small><b>12</b><div class="pd__spark"><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:65%"></i><i style="--h:85%"></i></div></div>
-                  </div>
-                  <div class="pd__card pd__skills"><small>Skill breakdown</small>
-                    <div class="pd__skill"><span>DSA</span><i style="--w:82%"></i></div>
-                    <div class="pd__skill"><span>OOP</span><i style="--w:74%"></i></div>
-                    <div class="pd__skill"><span>DBMS</span><i style="--w:58%" class="weak"></i></div>
-                  </div>
-                  <div class="pd__card pd__q"><small>AI question</small><p>Explain the difference between a process and a thread…</p></div>
+            <h1 class="hero__name anim" style="--d: 1">
+              Shaik Irfan <span class="grad">Sharieff</span>
+            </h1>
+
+            <p class="hero__role anim" style="--d: 2">
+              AI-Focused Developer <span>|</span> Software Developer
+            </p>
+
+            <p class="hero__statement anim" style="--d: 3">
+              Building Intelligent Applications &amp; Practical Software
+              Solutions.
+            </p>
+
+            <p class="hero__desc anim" style="--d: 4">
+              I'm a Computer Science Engineering student passionate about
+              software development, artificial intelligence and building
+              practical applications that solve real-world problems.
+            </p>
+
+            <!-- Hero Action Buttons -->
+            <div class="hero__actions anim" style="--d: 5">
+              <a href="#projects" class="btn btn--primary">
+                Explore My Projects
+                <svg><use href="#i-arrow" /></svg>
+              </a>
+
+              <!-- Opens Resume Preview -->
+              <a
+                href="#"
+                data-document-preview="assets/resume.pdf"
+                data-title="Shaik Irfan Sharieff — Resume"
+                class="btn btn--ghost"
+                aria-label="View my resume"
+              >
+                <svg><use href="#i-download" /></svg>
+                View Resume
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="socials anim" style="--d: 6">
+              <a href="mailto:irfan.skss786@gmail.com" aria-label="Email">
+                <svg><use href="#i-mail" /></svg>
+              </a>
+
+              <a
+                href="https://github.com/Shaik-Irfan-git-hub"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+              >
+                <svg><use href="#i-github" /></svg>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/irfanshaik2006/"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+              >
+                <svg><use href="#i-linkedin" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Profile Visual -->
+          <div class="hero__visual anim" style="--d: 3">
+            <div class="profile">
+              <div class="profile__frame">
+                <img
+                  src="assets/irfan-profile.webp"
+                  alt="Portrait of Shaik Irfan Sharieff"
+                  width="420"
+                  height="520"
+                  fetchpriority="high"
+                />
+              </div>
+
+              <!-- Floating Code Card -->
+              <div class="float float--code" aria-hidden="true">
+                <span class="dot r"></span>
+                <span class="dot y"></span>
+                <span class="dot g"></span>
+
+                <pre><span class="k">def</span> <span class="f">build</span>(idea):
+  <span class="k">return</span> <span class="s">"solution"</span></pre>
+              </div>
+
+              <!-- Floating AI Badge -->
+              <div class="float float--badge" aria-hidden="true">
+                <svg><use href="#i-sparkle" /></svg>
+
+                <div>
+                  <strong>AI-Focused</strong>
+                  <small>Developer</small>
                 </div>
               </div>
-              <span class="concept">Illustrative concept</span>
-            </div>
-            <div class="project__body">
-              <span class="badge-feat"><svg><use href="#i-sparkle"/></svg>Featured · Infosys Springboard Internship Project</span>
-              <h3>AI-Interview-Pro</h3>
-              <p class="project__sub">AI-Powered Mock Interview and Candidate Assessment Platform</p>
-              <p>An AI-powered platform designed to simulate technical interviews, evaluate candidate responses and provide performance insights to improve interview preparation.</p>
-              <ul class="features features--2">
-                <li>AI-generated interview questions</li><li>Candidate interview sessions</li>
-                <li>AI-based answer evaluation</li><li>Skill analytics &amp; performance breakdown</li>
-                <li>Weak-area identification</li><li>Candidate &amp; recruiter dashboards</li>
-                <li>Interview notifications &amp; reminders</li><li>Authentication &amp; role-based access</li>
-              </ul>
-              <ul class="tags tags--sm"><li>Python</li><li>FastAPI</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>PostgreSQL</li><li>Gemini API</li></ul>
-              <div class="project__actions"><a href="https://github.com/Shaik-Irfan-git-hub/AI-Interview-Pro" target="_blank" rel="noopener" class="btn btn--primary btn--sm"><svg><use href="#i-github"/></svg>View on GitHub</a></div>
-            </div>
-          </article>
 
-          <!-- Project 2 -->
-          <article class="project reveal" data-cat="web">
-            <div class="project__preview preview-food" aria-hidden="true">
-              <div class="pf__head"><b>Food Hub</b><span>Token #A-24</span></div>
-              <div class="pf__items">
-                <div><i></i><span>Veg Biryani</span><em class="ok">Available</em></div>
-                <div><i></i><span>Masala Dosa</span><em class="ok">Available</em></div>
-                <div><i></i><span>Paneer Roll</span><em class="off">10% off</em></div>
+              <!-- Floating CGPA Card -->
+              <div class="float float--stat" aria-hidden="true">
+                <strong>8.8</strong>
+                <small>B.Tech CGPA</small>
               </div>
-              <span class="concept">Illustrative concept</span>
             </div>
-            <div class="project__body">
-              <h3>Food Hub</h3>
-              <p class="project__sub">Smart College Canteen Management &amp; Food Ordering Platform</p>
-              <p>A web-based college canteen platform that helps students explore food items, check availability and place pre-orders.</p>
-              <ul class="features">
-                <li>Canteen &amp; food-item listings</li><li>Food availability</li><li>Pre-order &amp; token management</li>
-                <li>Discounts &amp; offers</li><li>Student feedback</li><li>Review-based food recommendations</li>
-              </ul>
-              <ul class="tags tags--sm"><li>HTML</li><li>CSS</li><li>Vanilla JavaScript</li></ul>
-              <div class="project__actions"><a href="https://github.com/Shaik-Irfan-git-hub" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg><use href="#i-github"/></svg>GitHub</a></div>
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="project reveal" data-cat="ai">
-            <div class="project__preview preview-chat" aria-hidden="true">
-              <div class="pc__msg user">What should I do for a mild headache?</div>
-              <div class="pc__msg bot">Rest, stay hydrated and consult a doctor if it persists.</div>
-              <div class="pc__msg user">Thanks!</div>
-              <span class="concept">Illustrative concept</span>
-            </div>
-            <div class="project__body">
-              <h3>Healthcare Chatbot</h3>
-              <p class="project__sub">Rule-Driven Health Query Assistant</p>
-              <p>A Python-based rule-driven healthcare chatbot that responds to predefined health-related user queries through conditional logic. It provides general responses only and does not perform medical diagnosis.</p>
-              <ul class="features">
-                <li>User interaction</li><li>Rule-based responses</li><li>Conditional response generation</li><li>Simple conversational interface</li>
-              </ul>
-              <ul class="tags tags--sm"><li>Python</li></ul>
-              <div class="project__actions"><a href="https://github.com/Shaik-Irfan-git-hub" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg><use href="#i-github"/></svg>GitHub</a></div>
-            </div>
-          </article>
-
-          <!-- Project 4 -->
-          <article class="project reveal" data-cat="web">
-            <div class="project__preview preview-hotel" aria-hidden="true">
-              <div class="ph__form">
-                <b>Book a room</b>
-                <i></i><i></i>
-                <div class="ph__row"><i></i><i></i></div>
-                <span>Check availability</span>
-              </div>
-              <span class="concept">Illustrative concept</span>
-            </div>
-            <div class="project__body">
-              <h3>Hotel Management System</h3>
-              <p class="project__sub">Frontend Hotel Booking Interface</p>
-              <p>A frontend-based hotel management website designed to provide a simple interface for hotel-related user interactions.</p>
-              <ul class="features">
-                <li>Login interface</li><li>Hotel booking forms</li><li>Responsive layouts</li><li>Interactive frontend components</li>
-              </ul>
-              <ul class="tags tags--sm"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul>
-              <div class="project__actions"><a href="https://github.com/Shaik-Irfan-git-hub" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg><use href="#i-github"/></svg>GitHub</a></div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ EDUCATION ============ -->
-    <section class="section section--tint" id="education">
-      <div class="container">
-        <div class="head reveal"><p class="eyebrow">Academic journey</p><h2 class="title">Education</h2></div>
-        <ol class="timeline">
-          <li class="tl reveal">
-            <span class="tl__dot"><svg><use href="#i-cap"/></svg></span>
-            <div class="tl__card">
-              <span class="tl__when">Currently pursuing · 3rd Year</span>
-              <h3>B.Tech — Computer Science and Engineering</h3>
-              <p>Aditya College of Engineering &amp; Technology</p>
-              <span class="score">CGPA 8.8</span>
-            </div>
-          </li>
-          <li class="tl reveal">
-            <span class="tl__dot"><svg><use href="#i-award"/></svg></span>
-            <div class="tl__card">
-              <span class="tl__when">2022 – 2025</span>
-              <h3>Diploma — Computer Engineering (CME)</h3>
-              <p>Aditya Polytechnic College</p>
-              <span class="score">CGPA 9.3</span>
-            </div>
-          </li>
-          <li class="tl reveal">
-            <span class="tl__dot"><svg><use href="#i-check"/></svg></span>
-            <div class="tl__card">
-              <span class="tl__when">Passed out 2022</span>
-              <h3>SSC</h3>
-              <p>Netaji Sri Vidya Niketan</p>
-              <span class="score">93%</span>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ CERTIFICATIONS & EXPERIENCE ============ -->
-    <section class="section" id="certifications">
-      <div class="container">
-        <div class="head reveal"><p class="eyebrow">Credentials</p><h2 class="title">Certifications &amp; Experience</h2></div>
-        <div class="certs">
-          <article class="cert reveal">
-            <div class="cert__icon"><svg><use href="#i-award"/></svg></div>
-            <span class="cert__type">Certification</span>
-            <h3>Programming in Java</h3>
-            <p>NPTEL SWAYAM</p>
-            <div class="cert__score"><strong>94%</strong><span>Score</span></div>
-          </article>
-          <article class="cert cert--exp reveal">
-            <div class="cert__icon"><svg><use href="#i-brief"/></svg></div>
-            <span class="cert__type">Internship Project</span>
-            <h3>Infosys Springboard Internship Project</h3>
-            <p>AI-Interview-Pro — AI Mock Interview and Candidate Assessment Platform</p>
-            <span class="cert__date">July 23, 2026 – September 17, 2026</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PROFILES ============ -->
-    <section class="section section--tint" id="profiles">
-      <div class="container">
-        <div class="head reveal"><p class="eyebrow">Find me online</p><h2 class="title">Professional Profiles</h2></div>
-        <div class="profiles">
-          <a class="pcard reveal" href="https://github.com/Shaik-Irfan-git-hub" target="_blank" rel="noopener">
-            <span class="pcard__icon gh"><svg><use href="#i-github"/></svg></span>
-            <h3>GitHub</h3>
-            <p>Explore my projects, repositories and coding work.</p>
-            <span class="pcard__link">github.com/Shaik-Irfan-git-hub <svg><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="pcard reveal" href="https://www.linkedin.com/in/irfanshaik2006/" target="_blank" rel="noopener">
-            <span class="pcard__icon li"><svg><use href="#i-linkedin"/></svg></span>
-            <h3>LinkedIn</h3>
-            <p>Connect with me professionally and explore my career journey.</p>
-            <span class="pcard__link">linkedin.com/in/irfanshaik2006 <svg><use href="#i-arrow"/></svg></span>
-          </a>
-        </div>
-        <div class="profiles__mail reveal">
-          <div class="socials">
-            <a href="mailto:irfan.skss786@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
-            <a href="https://github.com/Shaik-Irfan-git-hub" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
-            <a href="https://www.linkedin.com/in/irfanshaik2006/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
           </div>
-          <a href="mailto:irfan.skss786@gmail.com">irfan.skss786@gmail.com</a>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section" id="about">
+        <div class="container about">
+          <div class="reveal">
+            <p class="eyebrow">Get to know me</p>
+            <h2 class="title">About Me</h2>
+            <p class="lead">
+              I'm currently pursuing a
+              <strong>B.Tech in Computer Science and Engineering</strong> at
+              Aditya College of Engineering &amp; Technology, after completing a
+              Diploma in Computer Engineering.
+            </p>
+            <p>
+              I'm especially interested in
+              <strong>AI-powered applications</strong> — software that uses
+              intelligence to make everyday tasks simpler and more useful.
+              Through my projects I've developed both frontend and backend
+              components, from interface design to APIs and databases.
+            </p>
+            <p>
+              I enjoy turning ideas into practical software products, and I'm
+              continuously improving my programming and Data Structures &amp;
+              Algorithms skills through steady, hands-on practice.
+            </p>
+            <ul class="interests">
+              <li>AI-Applied Engineering</li>
+              <li>Software Development</li>
+              <li>Python Development</li>
+              <li>AI-powered Applications</li>
+            </ul>
+          </div>
+          <div class="stats reveal">
+            <div class="stat">
+              <svg><use href="#i-cap" /></svg><strong>8.8</strong
+              ><span>B.Tech CGPA</span><small>CSE · Currently 3rd year</small>
+            </div>
+            <div class="stat">
+              <svg><use href="#i-award" /></svg><strong>9.3</strong
+              ><span>Diploma CGPA</span><small>Computer Engineering</small>
+            </div>
+            <div class="stat">
+              <svg><use href="#i-check" /></svg><strong>93%</strong
+              ><span>SSC</span><small>Netaji Sri Vidya Niketan</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section class="section section--tint" id="skills">
+        <div class="container">
+          <div class="head reveal">
+            <p class="eyebrow">What I work with</p>
+            <h2 class="title">Technical Skills</h2>
+          </div>
+          <div class="skills">
+            <article class="skill reveal">
+              <div class="skill__icon">
+                <svg><use href="#i-code" /></svg>
+              </div>
+              <h3>Programming Languages</h3>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Python <em>(Basic)</em></li>
+                <li>C</li>
+                <li>C++ <em>(Basic)</em></li>
+              </ul>
+            </article>
+            <article class="skill reveal">
+              <div class="skill__icon">
+                <svg><use href="#i-globe" /></svg>
+              </div>
+              <h3>Web Development</h3>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Bootstrap</li>
+              </ul>
+            </article>
+            <article class="skill reveal">
+              <div class="skill__icon">
+                <svg><use href="#i-cpu" /></svg>
+              </div>
+              <h3>Computer Science</h3>
+              <ul class="tags">
+                <li>Data Structures &amp; Algorithms</li>
+                <li>Database Management Systems</li>
+                <li>Object-Oriented Programming</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="head reveal">
+            <p class="eyebrow">Selected work</p>
+            <h2 class="title">Featured Projects</h2>
+          </div>
+          <div class="filters reveal" role="group" aria-label="Filter projects">
+            <button class="filter active" data-filter="all" aria-pressed="true">
+              All
+            </button>
+            <button class="filter" data-filter="ai" aria-pressed="false">
+              AI / Python
+            </button>
+            <button class="filter" data-filter="web" aria-pressed="false">
+              Web Development
+            </button>
+          </div>
+
+          <div class="projects">
+            <!-- Project 1 — featured -->
+            <article class="project project--featured reveal" data-cat="ai web">
+              <div
+                class="project__preview preview-dash"
+                aria-label="Illustrative UI concept of the AI-Interview-Pro dashboard (not an actual screenshot)"
+              >
+                <div class="pd__bar">
+                  <span class="dot r"></span><span class="dot y"></span
+                  ><span class="dot g"></span
+                  ><em>ai-interview-pro · dashboard</em>
+                </div>
+                <div class="pd__body">
+                  <aside class="pd__side">
+                    <i class="on"></i><i></i><i></i><i></i>
+                  </aside>
+                  <div class="pd__main">
+                    <div class="pd__row">
+                      <div class="pd__card">
+                        <small>Overall score</small><b>78</b
+                        ><span class="pd__ring" style="--p: 78"></span>
+                      </div>
+                      <div class="pd__card">
+                        <small>Sessions</small><b>12</b>
+                        <div class="pd__spark">
+                          <i style="--h: 40%"></i><i style="--h: 55%"></i
+                          ><i style="--h: 45%"></i><i style="--h: 70%"></i
+                          ><i style="--h: 65%"></i><i style="--h: 85%"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="pd__card pd__skills">
+                      <small>Skill breakdown</small>
+                      <div class="pd__skill">
+                        <span>DSA</span><i style="--w: 82%"></i>
+                      </div>
+                      <div class="pd__skill">
+                        <span>OOP</span><i style="--w: 74%"></i>
+                      </div>
+                      <div class="pd__skill">
+                        <span>DBMS</span><i style="--w: 58%" class="weak"></i>
+                      </div>
+                    </div>
+                    <div class="pd__card pd__q">
+                      <small>AI question</small>
+                      <p>
+                        Explain the difference between a process and a thread…
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <span class="concept">Illustrative concept</span>
+              </div>
+              <div class="project__body">
+                <span class="badge-feat"
+                  ><svg><use href="#i-sparkle" /></svg>Featured · Infosys
+                  Springboard Internship Project</span
+                >
+                <h3>AI-Interview-Pro</h3>
+                <p class="project__sub">
+                  AI-Powered Mock Interview and Candidate Assessment Platform
+                </p>
+                <p>
+                  An AI-powered platform designed to simulate technical
+                  interviews, evaluate candidate responses and provide
+                  performance insights to improve interview preparation.
+                </p>
+                <ul class="features features--2">
+                  <li>AI-generated interview questions</li>
+                  <li>Candidate interview sessions</li>
+                  <li>AI-based answer evaluation</li>
+                  <li>Skill analytics &amp; performance breakdown</li>
+                  <li>Weak-area identification</li>
+                  <li>Candidate &amp; recruiter dashboards</li>
+                  <li>Interview notifications &amp; reminders</li>
+                  <li>Authentication &amp; role-based access</li>
+                </ul>
+                <ul class="tags tags--sm">
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>JavaScript</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>PostgreSQL</li>
+                  <li>Gemini API</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="https://github.com/Shaik-Irfan-git-hub/AI-Interview-Pro"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--primary btn--sm"
+                    ><svg><use href="#i-github" /></svg>View on GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project reveal" data-cat="web">
+              <div class="project__preview preview-food" aria-hidden="true">
+                <div class="pf__head">
+                  <b>Food Hub</b><span>Token #A-24</span>
+                </div>
+                <div class="pf__items">
+                  <div>
+                    <i></i><span>Veg Biryani</span><em class="ok">Available</em>
+                  </div>
+                  <div>
+                    <i></i><span>Masala Dosa</span><em class="ok">Available</em>
+                  </div>
+                  <div>
+                    <i></i><span>Paneer Roll</span><em class="off">10% off</em>
+                  </div>
+                </div>
+                <span class="concept">Illustrative concept</span>
+              </div>
+              <div class="project__body">
+                <h3>Food Hub</h3>
+                <p class="project__sub">
+                  Smart College Canteen Management &amp; Food Ordering Platform
+                </p>
+                <p>
+                  A web-based college canteen platform that helps students
+                  explore food items, check availability and place pre-orders.
+                </p>
+                <ul class="features">
+                  <li>Canteen &amp; food-item listings</li>
+                  <li>Food availability</li>
+                  <li>Pre-order &amp; token management</li>
+                  <li>Discounts &amp; offers</li>
+                  <li>Student feedback</li>
+                  <li>Review-based food recommendations</li>
+                </ul>
+                <ul class="tags tags--sm">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Vanilla JavaScript</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="https://github.com/Shaik-Irfan-git-hub"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--ghost btn--sm"
+                    ><svg><use href="#i-github" /></svg>GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project reveal" data-cat="ai">
+              <div class="project__preview preview-chat" aria-hidden="true">
+                <div class="pc__msg user">
+                  What should I do for a mild headache?
+                </div>
+                <div class="pc__msg bot">
+                  Rest, stay hydrated and consult a doctor if it persists.
+                </div>
+                <div class="pc__msg user">Thanks!</div>
+                <span class="concept">Illustrative concept</span>
+              </div>
+              <div class="project__body">
+                <h3>Healthcare Chatbot</h3>
+                <p class="project__sub">Rule-Driven Health Query Assistant</p>
+                <p>
+                  A Python-based rule-driven healthcare chatbot that responds to
+                  predefined health-related user queries through conditional
+                  logic. It provides general responses only and does not perform
+                  medical diagnosis.
+                </p>
+                <ul class="features">
+                  <li>User interaction</li>
+                  <li>Rule-based responses</li>
+                  <li>Conditional response generation</li>
+                  <li>Simple conversational interface</li>
+                </ul>
+                <ul class="tags tags--sm">
+                  <li>Python</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="https://github.com/Shaik-Irfan-git-hub"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--ghost btn--sm"
+                    ><svg><use href="#i-github" /></svg>GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project reveal" data-cat="web">
+              <div class="project__preview preview-hotel" aria-hidden="true">
+                <div class="ph__form">
+                  <b>Book a room</b>
+                  <i></i><i></i>
+                  <div class="ph__row"><i></i><i></i></div>
+                  <span>Check availability</span>
+                </div>
+                <span class="concept">Illustrative concept</span>
+              </div>
+              <div class="project__body">
+                <h3>Hotel Management System</h3>
+                <p class="project__sub">Frontend Hotel Booking Interface</p>
+                <p>
+                  A frontend-based hotel management website designed to provide
+                  a simple interface for hotel-related user interactions.
+                </p>
+                <ul class="features">
+                  <li>Login interface</li>
+                  <li>Hotel booking forms</li>
+                  <li>Responsive layouts</li>
+                  <li>Interactive frontend components</li>
+                </ul>
+                <ul class="tags tags--sm">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Bootstrap</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="https://github.com/Shaik-Irfan-git-hub"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--ghost btn--sm"
+                    ><svg><use href="#i-github" /></svg>GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDUCATION ============ -->
+      <section class="section section--tint" id="education">
+        <div class="container">
+          <div class="head reveal">
+            <p class="eyebrow">Academic journey</p>
+            <h2 class="title">Education</h2>
+          </div>
+          <ol class="timeline">
+            <li class="tl reveal">
+              <span class="tl__dot"
+                ><svg><use href="#i-cap" /></svg
+              ></span>
+              <div class="tl__card">
+                <span class="tl__when">Currently pursuing · 3rd Year</span>
+                <h3>B.Tech — Computer Science and Engineering</h3>
+                <p>Aditya College of Engineering &amp; Technology</p>
+                <span class="score">CGPA 8.8</span>
+              </div>
+            </li>
+            <li class="tl reveal">
+              <span class="tl__dot"
+                ><svg><use href="#i-award" /></svg
+              ></span>
+              <div class="tl__card">
+                <span class="tl__when">2022 – 2025</span>
+                <h3>Diploma — Computer Engineering (CME)</h3>
+                <p>Aditya Polytechnic College</p>
+                <span class="score">CGPA 9.3</span>
+              </div>
+            </li>
+            <li class="tl reveal">
+              <span class="tl__dot"
+                ><svg><use href="#i-check" /></svg
+              ></span>
+              <div class="tl__card">
+                <span class="tl__when">Passed out 2022</span>
+                <h3>SSC</h3>
+                <p>Netaji Sri Vidya Niketan</p>
+                <span class="score">93%</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ CERTIFICATIONS & EXPERIENCE ============ -->
+      <section class="section" id="certifications">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="eyebrow">My Achievements</p>
+            <h2 class="section__title">Certifications &amp; Experience</h2>
+            <p class="section__desc">
+              Professional certifications and practical learning experiences.
+            </p>
+          </div>
+
+          <div class="certs">
+            <!-- NPTEL CERTIFICATE -->
+            <article
+              class="cert cert--interactive reveal"
+              data-tilt
+              data-document="assets/certificates/nptel_java_e-certificate.pdf"
+              data-title="Programming in Java — NPTEL"
+              tabindex="0"
+              role="button"
+              aria-label="Preview NPTEL Programming in Java certificate"
+            >
+              <div class="cert__top">
+                <div class="cert__icon">
+                  <svg><use href="#i-award" /></svg>
+                </div>
+                <span class="cert__badge">Certification</span>
+              </div>
+
+              <span class="cert__type">NPTEL · SWAYAM</span>
+
+              <h3>Programming in Java</h3>
+
+              <p>
+                Successfully completed the 12-week Programming in Java course.
+              </p>
+
+              <div class="cert__score">
+                <strong>94%</strong>
+                <span>Score achieved</span>
+              </div>
+
+              <div class="cert__footer">
+                <span>Jan – Apr 2026</span>
+                <span class="cert__view">
+                  View Certificate
+                  <svg><use href="#i-arrow" /></svg>
+                </span>
+              </div>
+            </article>
+
+            <!-- INFOSYS CERTIFICATE -->
+            <article
+              class="cert cert--interactive cert--exp reveal"
+              data-tilt
+              data-document="assets/certificates/Irfan_Infosys_Certificate.pdf"
+              data-title="Infosys Springboard Internship"
+              tabindex="0"
+              role="button"
+              aria-label="Preview Infosys internship certificate"
+            >
+              <div class="cert__top">
+                <div class="cert__icon">
+                  <svg><use href="#i-brief" /></svg>
+                </div>
+                <span class="cert__badge">Internship</span>
+              </div>
+
+              <span class="cert__type">Infosys Springboard</span>
+
+              <h3>AI-Driven Interview Intelligence Platform</h3>
+
+              <p>
+                Internship experience in communication and candidate skill
+                evaluation.
+              </p>
+
+              <span class="cert__date">July 15 – September 20, 2026</span>
+
+              <div class="cert__footer">
+                <span>Internship 7.0 (B2)</span>
+                <span class="cert__view">
+                  View Certificate
+                  <svg><use href="#i-arrow" /></svg>
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROFILES ============ -->
+      <section class="section section--tint" id="profiles">
+        <div class="container">
+          <div class="head reveal">
+            <p class="eyebrow">Find me online</p>
+            <h2 class="title">Professional Profiles</h2>
+          </div>
+          <div class="profiles">
+            <a
+              class="pcard reveal"
+              href="https://github.com/Shaik-Irfan-git-hub"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="pcard__icon gh"
+                ><svg><use href="#i-github" /></svg
+              ></span>
+              <h3>GitHub</h3>
+              <p>Explore my projects, repositories and coding work.</p>
+              <span class="pcard__link"
+                >github.com/Shaik-Irfan-git-hub
+                <svg><use href="#i-arrow" /></svg
+              ></span>
+            </a>
+            <a
+              class="pcard reveal"
+              href="https://www.linkedin.com/in/irfanshaik2006/"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="pcard__icon li"
+                ><svg><use href="#i-linkedin" /></svg
+              ></span>
+              <h3>LinkedIn</h3>
+              <p>
+                Connect with me professionally and explore my career journey.
+              </p>
+              <span class="pcard__link"
+                >linkedin.com/in/irfanshaik2006
+                <svg><use href="#i-arrow" /></svg
+              ></span>
+            </a>
+          </div>
+          <div class="profiles__mail reveal">
+            <div class="socials">
+              <a href="mailto:irfan.skss786@gmail.com" aria-label="Email"
+                ><svg><use href="#i-mail" /></svg
+              ></a>
+              <a
+                href="https://github.com/Shaik-Irfan-git-hub"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                ><svg><use href="#i-github" /></svg
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/irfanshaik2006/"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                ><svg><use href="#i-linkedin" /></svg
+              ></a>
+            </div>
+            <a href="mailto:irfan.skss786@gmail.com">irfan.skss786@gmail.com</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section" id="contact">
+        <div class="container contact">
+          <div class="contact__info reveal">
+            <p class="eyebrow">Let's talk</p>
+            <h2 class="title">Get In Touch</h2>
+            <p>
+              Open to internships, AI engineering opportunities and
+              collaboration. Feel free to reach out.
+            </p>
+            <ul class="clist">
+              <li>
+                <a href="mailto:irfan.skss786@gmail.com"
+                  ><span
+                    ><svg><use href="#i-mail" /></svg
+                  ></span>
+                  <div><small>Email</small>irfan.skss786@gmail.com</div></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Shaik-Irfan-git-hub"
+                  target="_blank"
+                  rel="noopener"
+                  ><span
+                    ><svg><use href="#i-github" /></svg
+                  ></span>
+                  <div><small>GitHub</small>Shaik-Irfan-git-hub</div></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/irfanshaik2006/"
+                  target="_blank"
+                  rel="noopener"
+                  ><span
+                    ><svg><use href="#i-linkedin" /></svg
+                  ></span>
+                  <div><small>LinkedIn</small>irfanshaik2006</div></a
+                >
+              </li>
+            </ul>
+          </div>
+          <form class="form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Name</label
+              ><input
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              /><span class="err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              /><span class="err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label
+              ><input id="subject" name="subject" type="text" required /><span
+                class="err"
+                aria-live="polite"
+              ></span>
+            </div>
+            <div class="field">
+              <label for="message">Message</label
+              ><textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea
+              ><span class="err" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">
+              Send Message<svg><use href="#i-arrow" /></svg>
+            </button>
+            <p
+              class="form__status"
+              id="formStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <p class="form__note">
+              This form opens your email app with the message pre-filled —
+              nothing is sent until you press send there.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a href="#home" class="logo">Irfan<span>.</span></a>
+        <p>
+          Designed &amp; Built by Shaik Irfan Sharieff · ©
+          <span id="year"></span>
+        </p>
+        <div class="socials socials--sm">
+          <a
+            href="https://github.com/Shaik-Irfan-git-hub"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+            ><svg><use href="#i-github" /></svg
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/irfanshaik2006/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+            ><svg><use href="#i-linkedin" /></svg
+          ></a>
+          <a href="mailto:irfan.skss786@gmail.com" aria-label="Email"
+            ><svg><use href="#i-mail" /></svg
+          ></a>
         </div>
       </div>
-    </section>
+    </footer>
 
-    <!-- ============ CONTACT ============ -->
-    <section class="section" id="contact">
-      <div class="container contact">
-        <div class="contact__info reveal">
-          <p class="eyebrow">Let's talk</p>
-          <h2 class="title">Get In Touch</h2>
-          <p>Open to internships, AI engineering opportunities and collaboration. Feel free to reach out.</p>
-          <ul class="clist">
-            <li><a href="mailto:irfan.skss786@gmail.com"><span><svg><use href="#i-mail"/></svg></span><div><small>Email</small>irfan.skss786@gmail.com</div></a></li>
-            <li><a href="https://github.com/Shaik-Irfan-git-hub" target="_blank" rel="noopener"><span><svg><use href="#i-github"/></svg></span><div><small>GitHub</small>Shaik-Irfan-git-hub</div></a></li>
-            <li><a href="https://www.linkedin.com/in/irfanshaik2006/" target="_blank" rel="noopener"><span><svg><use href="#i-linkedin"/></svg></span><div><small>LinkedIn</small>irfanshaik2006</div></a></li>
-          </ul>
+    <button class="to-top" id="toTop" aria-label="Scroll to top">
+      <svg><use href="#i-up" /></svg>
+    </button>
+
+    <!-- ============ DOCUMENT PREVIEW MODAL (single instance) ============ -->
+    <div class="document-modal" id="documentModal" aria-hidden="true">
+      <div class="document-modal__backdrop" data-modal-close></div>
+
+      <div
+        class="document-modal__panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="documentTitle"
+      >
+        <div class="document-modal__header">
+          <div class="document-modal__heading">
+            <span class="document-modal__eyebrow">DOCUMENT VIEWER</span>
+            <h2 id="documentTitle">Document Preview</h2>
+          </div>
+
+          <button
+            class="document-modal__close"
+            type="button"
+            aria-label="Close preview"
+            data-modal-close
+          >
+            &times;
+          </button>
         </div>
-        <form class="form reveal" id="contactForm" novalidate>
-          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required /><span class="err" aria-live="polite"></span></div>
-          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required /><span class="err" aria-live="polite"></span></div>
-          <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" required /><span class="err" aria-live="polite"></span></div>
-          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea><span class="err" aria-live="polite"></span></div>
-          <button type="submit" class="btn btn--primary btn--block">Send Message<svg><use href="#i-arrow"/></svg></button>
-          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
-          <p class="form__note">This form opens your email app with the message pre-filled — nothing is sent until you press send there.</p>
-        </form>
-      </div>
-    </section>
-  </main>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <a href="#home" class="logo">Irfan<span>.</span></a>
-      <p>Designed &amp; Built by Shaik Irfan Sharieff · © <span id="year"></span></p>
-      <div class="socials socials--sm">
-        <a href="https://github.com/Shaik-Irfan-git-hub" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
-        <a href="https://www.linkedin.com/in/irfanshaik2006/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
-        <a href="mailto:irfan.skss786@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+        <div class="document-modal__viewer">
+          <iframe
+            id="documentFrame"
+            title="PDF document preview"
+            src="about:blank"
+          ></iframe>
+        </div>
+
+        <div class="document-modal__footer">
+          <span class="document-modal__hint">
+            Preview your document before downloading.
+          </span>
+
+          <div class="document-modal__actions">
+            <a
+              id="documentOpen"
+              class="btn btn--ghost"
+              href="#"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg><use href="#i-external" /></svg>
+              Open in new tab
+            </a>
+
+            <a id="documentDownload" class="btn btn--primary" href="#" download>
+              <svg><use href="#i-download" /></svg>
+              <span id="documentDownloadLabel">Download</span>
+            </a>
+
+            <button class="btn btn--ghost" type="button" data-modal-close>
+              Close
+            </button>
+          </div>
+        </div>
       </div>
     </div>
-  </footer>
 
-  <button class="to-top" id="toTop" aria-label="Scroll to top"><svg><use href="#i-up"/></svg></button>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
