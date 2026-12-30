@@ -90,23 +90,6 @@
     revealEls.forEach((el) => el.classList.add("in"));
   }
 
-  /* ---------- Project filtering ---------- */
-  const filters = $$(".filter");
-  const projects = $$(".project");
-  filters.forEach((btn) =>
-    btn.addEventListener("click", () => {
-      const f = btn.dataset.filter;
-      filters.forEach((b) => {
-        b.classList.toggle("active", b === btn);
-        b.setAttribute("aria-pressed", String(b === btn));
-      });
-      projects.forEach((p) => {
-        const show = f === "all" || (p.dataset.cat || "").split(" ").includes(f);
-        p.classList.toggle("hidden", !show);
-      });
-    })
-  );
-
   /* ---------- Contact form (validation + mailto handoff) ---------- */
   const form = $("#contactForm");
   const status = $("#formStatus");
